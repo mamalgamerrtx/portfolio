@@ -2,7 +2,7 @@
 
 My personal portfolio site, hand-coded with HTML, CSS, and JavaScript. No frameworks or page builders.
 
-**Live site:** https://mamalgamerrtx.github.io/portfolio/
+**Live site:** https://maxashk.com
 
 ![Portrait](assets/pfp.jpg)
 
