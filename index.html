@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Max Ashk — Web Developer</title>
+    <meta
+      name="description"
+      content="Max Ashk is a web developer and CSUN Computer Information Technology student in Los Angeles."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#" class="logo">Max Ashk</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <div class="hero-text">
+          <h1>Hi, I'm Max Ashk.</h1>
+          <p>
+            Full Stack Software Engineer and Computer Information Technology
+            student at California State University, Northridge. I build fast,
+            accessible websites, backed by experience with cloud infrastructure
+            and databases.
+          </p>
+          <a href="#projects" class="button">See my work</a>
+        </div>
+        <div class="hero-media">
+          <img
+            src="assets/pfp.jpg"
+            alt="Portrait of Max Ashk"
+            class="hero-img"
+          />
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About me</h2>
+        <div class="about-content">
+          <p>
+            I'm a Computer Information Technology student at California State
+            University, Northridge, graduating in 2028. I like building things
+            for the web, from the layout and design down to the database behind
+            it.
+          </p>
+          <p>
+            I've worked with AWS (RDS and DynamoDB), MySQL, Linux, and virtual
+            machines, so I understand how a site runs once it's live, not just
+            how it looks. I've also spent several years in video production and
+            IT support, which taught me to communicate clearly and solve
+            problems quickly.
+          </p>
+          <p>
+            I'm based in Canoga Park, California and speak English and Farsi.
+          </p>
+        </div>
+      </section>
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <img
+              src="assets/spendly.png"
+              alt="Screenshot of Spendly project"
+            />
+            <div class="project-info">
+              <h3>Spendly</h3>
+              <p>Personal expense tracker built with Next.js 16 and React 19</p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Next.js</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://mamalgamerrtx.github.io/spendly/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/mamalgamerrtx/spendly"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/nft.png" alt="Screenshot of NFT Marketplace" />
+            <div class="project-info">
+              <h3>NFT Marketplace</h3>
+              <p>An NFT marketplace built with React (Internship Demo)</p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://mamalgamerrtx.github.io/max-internship/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/mamalgamerrtx/max-internship"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img
+              src="assets/onemovie.png"
+              alt="Screenshot of One Movie project"
+            />
+            <div class="project-info">
+              <h3>One Movie</h3>
+              <p>A movie search app built with React and React Router</p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>React Router</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://mamalgamerrtx.github.io/movie-project-react/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/mamalgamerrtx/movie-project-react"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Copy the whole <article> block above for each new project -->
+        </div>
+      </section>
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Front-end</h3>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Node.js</li>
+              <li>Typescript</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Back-end &amp; Databases</h3>
+            <ul class="tags">
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>AWS (RDS, DynamoDB)</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Cloud &amp; Systems</h3>
+            <ul class="tags">
+              <li>Linux</li>
+              <li>VMware</li>
+              <li>Networking</li>
+              <li>CLI</li>
+              <li>AWS</li>
+              <li>Azure</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Let's talk</h2>
+        <p class="contact-text">
+          I'm looking for web development roles in Canoga Park, California, or
+          remote opportunities. The fastest way to reach me is via email:
+        </p>
+        <a href="mailto:mahyar.ashk@yahoo.com" class=""
+          >mahyar.ashk@yahoo.com</a
+        >
+        <a href="mailto:mahyar.ashk@yahoo.com" class="button">Email me</a>
+        <ul class="social-links">
+          <li>
+            <a
+              href="https://www.linkedin.com/in/maxashk/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/mamalgamerrtx/"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >
+          </li>
+          <li>
+            <a href="assets/resume.pdf" target="_blank" rel="noopener"
+              >Resume (PDF)</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Max Ashk</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
