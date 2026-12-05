@@ -4,8 +4,6 @@ My personal portfolio site, hand-coded with HTML, CSS, and JavaScript. No framew
 
 **Live site:** https://maxashk.com
 
-![Portrait](assets/pfp.jpg)
-
 ## About
 
 I'm a Full Stack Software Engineer and Computer Information Technology student at California State University, Northridge, based in Los Angeles. This site shows my projects and skills, and how to get in touch.
